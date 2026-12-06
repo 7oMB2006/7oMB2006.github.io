@@ -6,7 +6,7 @@ export type LifeKline = {
 	close: number;
 };
 
-export const lifeKlineUpdatedAt = "2026-12-01";
+export const lifeKlineUpdatedAt = "2026-12-07";
 
 export const lifeKlineData: LifeKline[] = [
 	{ date: "2026-06-03", open: 100, high: 100, low: 93, close: 97 },
@@ -873,5 +873,40 @@ export const lifeKlineData: LifeKline[] = [
 		high: 836.16,
 		low: 752.54,
 		close: 752.54,
+	},
+	{
+		date: "2026-12-01",
+		open: 752.54,
+		high: 782.64,
+		low: 752.54,
+		close: 752.54,
+	},
+	{
+		date: "2026-12-02",
+		open: 752.54,
+		high: 767.59,
+		low: 752.54,
+		close: 767.59,
+	},
+	{
+		date: "2026-12-03",
+		open: 767.59,
+		high: 782.94,
+		low: 752.24,
+		close: 767.59,
+	},
+	{
+		date: "2026-12-04",
+		open: 767.59,
+		high: 821.32,
+		low: 767.59,
+		close: 821.32,
+	},
+	{
+		date: "2026-12-05",
+		open: 821.32,
+		high: 821.32,
+		low: 763.83,
+		close: 763.83,
 	},
 ];
