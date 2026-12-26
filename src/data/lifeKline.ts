@@ -6,7 +6,7 @@ export type LifeKline = {
 	close: number;
 };
 
-export const lifeKlineUpdatedAt = "2026-12-07";
+export const lifeKlineUpdatedAt = "2026-12-26";
 
 export const lifeKlineData: LifeKline[] = [
 	{ date: "2026-06-03", open: 100, high: 100, low: 93, close: 97 },
@@ -909,4 +909,24 @@ export const lifeKlineData: LifeKline[] = [
 		low: 763.83,
 		close: 763.83,
 	},
+	{ date: "2026-12-06", open: 763.83, high: 763.83, low: 718, close: 733.28 },
+	{ date: "2026-12-07", open: 733.28, high: 733.28, low: 659.95, close: 659.95 },
+	{ date: "2026-12-08", open: 659.95, high: 666.55, low: 620.35, close: 666.55 },
+	{ date: "2026-12-09", open: 666.55, high: 666.55, low: 613.23, close: 613.23 },
+	{ date: "2026-12-10", open: 613.23, high: 662.29, low: 613.23, close: 662.29 },
+	{ date: "2026-12-11", open: 662.29, high: 675.54, low: 662.29, close: 675.54 },
+	{ date: "2026-12-12", open: 675.54, high: 675.54, low: 662.03, close: 662.03 },
+	{ date: "2026-12-13", open: 662.03, high: 662.03, low: 635.55, close: 635.55 },
+	{ date: "2026-12-14", open: 635.55, high: 635.55, low: 610.13, close: 610.13 },
+	{ date: "2026-12-15", open: 610.13, high: 610.13, low: 597.93, close: 597.93 },
+	{ date: "2026-12-16", open: 597.93, high: 597.93, low: 579.99, close: 597.93 },
+	{ date: "2026-12-17", open: 597.93, high: 657.72, low: 597.93, close: 657.72 },
+	{ date: "2026-12-18", open: 657.72, high: 697.18, low: 657.72, close: 697.18 },
+	{ date: "2026-12-19", open: 697.18, high: 766.9, low: 683.24, close: 766.9 },
+	{ date: "2026-12-20", open: 766.9, high: 843.59, low: 766.9, close: 843.59 },
+	{ date: "2026-12-21", open: 843.59, high: 885.77, low: 818.28, close: 885.77 },
+	{ date: "2026-12-22", open: 885.77, high: 885.77, low: 850.34, close: 850.34 },
+	{ date: "2026-12-23", open: 850.34, high: 850.34, low: 799.32, close: 816.33 },
+	{ date: "2026-12-24", open: 816.33, high: 816.33, low: 767.35, close: 767.35 },
+	{ date: "2026-12-25", open: 767.35, high: 767.35, low: 736.66, close: 752 },
 ];
